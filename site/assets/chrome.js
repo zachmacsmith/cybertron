@@ -23,7 +23,7 @@ export function brandMark(size = 32) {
 }
 
 export function chrome({ active = "", over = false, links = {} } = {}) {
-  const L = Object.assign({ home: siteUrl("index.html"), experiment: siteUrl("experiment.html"), runs: siteUrl("runs.html"), notes: siteUrl("notes.html") }, links);
+  const L = Object.assign({ home: siteUrl("index.html"), experiment: "https://zachmacsmith.com/writing/essays/ai-societies", runs: siteUrl("runs.html"), notes: siteUrl("notes.html") }, links);
   const nav = [[L.experiment, "The experiment", "experiment"], [L.runs, "Runs", "runs"], [L.notes, "Notes", "notes"]];
   const head = document.createElement("header");
   head.className = "site-head" + (over ? " over" : "");
